@@ -13,3 +13,7 @@
 **The Macharian Sector map has Journal pins that don't do anything when I click them!**
 
 > There are many more icons/labels/locations on the map than are detailed in the book. Everything not detailed still has a journal pin, but with no journal reference, these merely serve as labels. If a future book adds detail to them, I will try to add the reference to the pin in the sector map
+
+**How do I use/add Psychic Powers?**
+
+> The Powers tab appears on a character sheet only if they have a Psychic Power to begin with, so you'll need to add one to the Actor, either from the world or a Compendium. 
