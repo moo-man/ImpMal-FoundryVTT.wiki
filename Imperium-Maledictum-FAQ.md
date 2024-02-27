@@ -17,3 +17,11 @@
 **How do I use/add Psychic Powers?**
 
 > The Powers tab appears on a character sheet only if they have a Psychic Power to begin with, so you'll need to add one to the Actor, either from the world or a Compendium. 
+
+**How does opposed tests / attacking work?**
+
+> When you target a token and roll a test, you've initiated an opposed roll. The next roll performed by the target will be the defense roll. If the initiator used an attack, once the defensive roll is complete, damage will be calculated, and there will be a button to apply the damage. 
+
+**How do UNOPPOSED attacks work?**
+
+> After you've made an attack, right click the chat card, there will be a button to designate the targets as unopposed, this proceeds the same way as opposed rolls but they will be considered to have rolled "0 SL"
