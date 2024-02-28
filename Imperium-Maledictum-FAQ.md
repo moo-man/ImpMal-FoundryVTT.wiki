@@ -28,4 +28,4 @@
 
 **How do Zones work?**
 
-> Currently Zones are created using the Drawing feature. Create a shape and give it some text, and it will be considered a Zone. Zones can be targeted by effects and given traits via the Cog button on the Drawing HUD or the header of the Drawing sheet.
+> Currently Zones are created using the Drawing feature. Create a shape and give it some text and it will be considered a Zone. Zones can be targeted by effects and given traits via the Cog button on the Drawing HUD or the header of the Drawing sheet.
