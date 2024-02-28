@@ -25,3 +25,7 @@
 **How do UNOPPOSED attacks work?**
 
 > After you've made an attack, right click the chat card, there will be a button to designate the targets as unopposed, this proceeds the same way as opposed rolls but they will be considered to have rolled "0 SL"
+
+**How do Zones work?**
+
+> Currently Zones are created using the Drawing feature. Create a shape and give it some text, and it will be considered a Zone. Zones can be targeted by effects and given traits via the Cog button on the Drawing HUD or the header of the Drawing sheet.
