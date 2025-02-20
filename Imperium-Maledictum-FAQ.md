@@ -29,3 +29,39 @@
 **How do Zones work?**
 
 > Currently Zones are created using the Drawing feature. Create a shape and give it some text and it will be considered a Zone. Zones can be targeted by effects and given traits via the Cog button on the Drawing HUD or the header of the Drawing sheet.
+
+**How do chat commands work?**
+
+> There are two commands currently available
+
+### Reward
+Command: `/reward`
+
+Arguments: `xp` `solars` `reason`
+
+Default: `xp`
+
+#### Example
+
+`/reward 50 solars=100 reason=Mission Complete`
+
+(same as)
+
+`/reward xp=50 solars=100 reason=Mission Complete`
+
+### Corruption
+Command: `/corruption`
+
+Arguments: `exposure` `corruption` `source`
+
+Default: `exposure`
+
+#### Example
+`/corruption moderate source=Daemonic Temple`
+
+(same as)
+
+`/corruption exposure=moderate source=Daemonic Temple`
+
+
+`/corruption corruption=10 source=Super Daemon`
